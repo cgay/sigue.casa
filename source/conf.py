@@ -7,7 +7,7 @@
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
 project = 'sigue.casa'
-copyright = '2026, Carl Gay'
+copyright = '2026, Carl Gay - Email: reverse("moc.liamg@yaglrac")'
 author = 'Carl Gay'
 
 # -- General configuration ---------------------------------------------------
@@ -23,5 +23,6 @@ exclude_patterns = []
 # -- Options for HTML output -------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#options-for-html-output
 
-html_theme = 'alabaster'
+html_theme = 'furo'
 html_static_path = ['_static']
+html_title = project
